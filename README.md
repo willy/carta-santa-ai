@@ -1,6 +1,6 @@
 # La Correspondencia de Santa
 
-Aplicación web construida con **Next.js (App Router)**, **Vertex AI (Gemini)** y **Cloud Firestore**, como producto del reto [**12 Días con Gemini** de códigofacilito y Google](https://codigofacilito.com/gemini), integrando el ecosistema **Gemini / Google Cloud** de extremo a extremo (generación con IA (SDD), persistencia administrada y despliegue serverless en Cloud Run). Permite escribir una carta a Santa Claus, recibir una respuesta personalizada en formato de postal y consultar el historial de cartas almacenadas de forma persistente.
+Aplicación web construida con **Next.js (App Router)**, **Vertex AI (Gemini)** y **Cloud Firestore**, como producto del reto [**12 Días con Gemini** de códigofacilito y Google](https://codigofacilito.com/gemini), integrando el ecosistema **Gemini / Google Cloud** de extremo a extremo (creación con Antigravity, uso de modelo IA, persistencia administrada y despliegue serverless en Cloud Run). Permite escribir una carta a Santa Claus, recibir una respuesta personalizada en formato de postal y consultar el historial de cartas almacenadas de forma persistente.
 
 ---
 
@@ -48,7 +48,7 @@ Aplicación web construida con **Next.js (App Router)**, **Vertex AI (Gemini)** 
                 └── route.ts
 ```
 
-## Especificaciones
+## Especificación (**SDD**)
 
 Consulta las especificaciones funcionales y técnicas en [SPEC.md](SPEC.md).
 
