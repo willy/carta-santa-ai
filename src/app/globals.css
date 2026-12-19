@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-playfair), Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+@layer base {
+  :root {
+    --canvas: #faf7f2;
+    --surface: #fffdf9;
+    --surface-muted: #f3ede2;
+    --ink: #1c1917;
+    --ink-muted: #57534e;
+    --border-hairline: #e5dccd;
+    --accent-crimson: #9f1239;
+    --accent-crimson-hover: #881337;
+    --accent-pine: #14532d;
+  }
+
+  html {
+    background-color: var(--canvas);
+    color: var(--ink);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--canvas);
+    color: var(--ink);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+}
+
+.airmail-edge {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #9f1239 0px,
+    #9f1239 10px,
+    transparent 10px,
+    transparent 18px,
+    #14532d 18px,
+    #14532d 28px,
+    transparent 28px,
+    transparent 36px
+  );
+}
